@@ -7,6 +7,7 @@ struct tm localtime(const time_t* timep);
 struct tm* localtime: 시간 정보가 들어가는 구조체 포인터
 
 struct tm{
+
   int tm_sec;
   int tm_min;
   int tm_hour;
